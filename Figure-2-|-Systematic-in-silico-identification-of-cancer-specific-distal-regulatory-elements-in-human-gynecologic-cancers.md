@@ -3,7 +3,7 @@
 In order to link variation in chromatin accessibility to differences in gene expression, we carried out a large-scale peak-to-gene linkage analysis, available in the ArchR suite of programs, and introduced a sophisticated empirical false discovery rate (eFDR) procedure for determining statistically significant peak-to-gene associations in single-cell data (Granja et al., 2021; Storey and Tibshirani, 2003). While this approach offers similar results to the standard Benjamini-Hochberg procedure, we are able to more clearly demonstrate that peak accessibility is a significant factor in determining inferred gene expression as shown in the correlation and p-value histograms below:
 
 <p align="center">
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Histograms_P2G.PNG" width="450" height="600">
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/eFDR_permute.PNG" width="450" height="600">
 </p>
 
 
