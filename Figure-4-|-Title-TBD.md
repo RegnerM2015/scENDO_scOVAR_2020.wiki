@@ -5,7 +5,7 @@ The analyses performed for Figure 4, showcasing the High-Grade Serous Ovarian Ca
 
 After processing each patient tumor sample, we run the following script that combines the Seurat objects for Patients 8 & 9 into one multi-sample Seurat object representing the HGSOC cohort of Patients 8 & 9. The starting input(s) for this script are the individual patient Seurat objects. The output is a fully processed multi-sample (HGSOC cohort) Seurat object. The following tasks are performed on this multi-sample Seurat object: 
 
-#### [/scRNA-seq Processing Scripts/EEC_Cohort/Patients8-9_scRNA-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scRNA-seq%20Processing%20Scripts/HGSOC_Cohort)
+#### [/scRNA-seq Processing Scripts/HGSOC_Cohort/Patients8-9_scRNA-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scRNA-seq%20Processing%20Scripts/HGSOC_Cohort)
 1. Re-normalize and re-scale
 1. Feature selection, dimension reduction and clustering 
 1. Retain inferred CNVs from individual sample processing 
