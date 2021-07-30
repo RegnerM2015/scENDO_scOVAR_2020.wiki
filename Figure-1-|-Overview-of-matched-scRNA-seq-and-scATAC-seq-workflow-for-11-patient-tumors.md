@@ -17,6 +17,7 @@ After processing each patient tumor sample, we run the following script that com
 1. Retain inferred CNVs from individual sample processing 
 1. Assign cell type labels to clusters based on the majority label within each cluster
 1. Verify SingleR cell type labels with cell type gene signatures from PanglaoDB using Seurat's *AddModuleScore()*
+1. Differential expression analysis (Seurat's `FindAllMarkers`)
 1. Save Seurat object as rds object
 
 #### Helpful graphic of scRNA-seq processing workflow:
