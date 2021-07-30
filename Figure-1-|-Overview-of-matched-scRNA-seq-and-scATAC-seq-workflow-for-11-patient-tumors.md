@@ -20,12 +20,6 @@ After processing each patient tumor sample, we run the following script that com
 1. Differential expression analysis (Seurat's `FindAllMarkers`)
 1. Save Seurat object as rds object
 
-#### Helpful graphic of scRNA-seq processing workflow:
-
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="400" height="1000">
-
-
-
 
 # scATAC-seq processing workflow
 
@@ -35,3 +29,12 @@ After processing each patient tumor sample, we run the following script that com
 1. Plot intermediate UMAP plots 
 1. Peak calling within each inferred cell type subcluster
 1. Plot intermediate heatmaps 
+
+
+
+#### Helpful graphic of scRNA-seq processing workflow:
+
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="400" height="1000">
+
+
+
