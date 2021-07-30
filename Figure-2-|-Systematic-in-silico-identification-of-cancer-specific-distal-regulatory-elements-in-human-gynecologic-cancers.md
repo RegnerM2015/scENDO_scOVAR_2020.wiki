@@ -1,4 +1,4 @@
-## Peak-to-gene correlation analysis with empirical false discovery rate (eFDR)
+## Part I: Peak-to-gene correlation analysis with empirical false discovery rate (eFDR)
 
 In order to link variation in chromatin accessibility to differences in gene expression, we carried out a large-scale peak-to-gene linkage analysis, available in the ArchR suite of programs, and introduced a sophisticated empirical false discovery rate (eFDR) procedure for determining statistically significant peak-to-gene associations in single-cell data (Granja et al., 2021; Storey and Tibshirani, 2003). While this approach offers similar results to the standard Benjamini-Hochberg procedure, we are able to more clearly demonstrate that peak accessibility is a significant factor in determining inferred gene expression as shown in the correlation and p-value histograms below:
 
