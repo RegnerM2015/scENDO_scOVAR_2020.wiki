@@ -12,7 +12,7 @@ For each patient tumor sample, we run essentially the same script that performs 
 After processing each patient tumor sample, we run the following script that combines all individual Seurat objects into one multi-sample Seurat object representing the full cohort of 11 patient samples. The following tasks are performed on this multi-sample (full cohort) Seurat object: 
 
 #### /Full_Cohort/Patients1-11_scRNA-seq.R
-1. Preprocessing & QC
+1. Re-normalize and re-scale
 1. Feature selection, dimension reduction and clustering 
 1. Retain inferred CNVs from individual sample processing 
 1. Assign cell type labels to clusters based on the majority label within each cluster
