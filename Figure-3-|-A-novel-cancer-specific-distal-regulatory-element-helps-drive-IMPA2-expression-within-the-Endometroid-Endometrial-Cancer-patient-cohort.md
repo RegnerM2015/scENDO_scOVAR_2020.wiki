@@ -37,7 +37,7 @@ Note that the last five steps are performed later on.
 
 The starting input for this workflow is the multi-sample ArchR Project (including cells from all 11 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/EEC_Cohort/Patients1-5_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/EEC_Cohort) presented earlier in this wiki page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with a heatmap showing that distal peak accessibility is tightly linked to inferred gene expression. We also write out a peak-to-gene metadata table that lists the peak coordinates, peak type (distal, promoter, intronic,exonic), gene name, correlation value, p-value, variance measures, etc. 
 
-#### [/PeaktoGeneLink_Analysis/EEC_Cohort/EECCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/EEC_Cohort)
+#### [/PeaktoGeneLink_Analysis/EEC_Cohort/EEC_Cohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/EEC_Cohort)
 1. Run peak-to-gene correlation analysis under the permuted null condition 100 times record how many associations have a p-value <= alpha threshold
 1. Run peak-to-gene correlation analysis with the observed data and record how many associations have a p-value <= alpha threshold
 1. Screen for statistically significant distal peak-to-gene links <= alpha threshold with the estimated eFDR
@@ -54,7 +54,7 @@ The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-g
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Overlap.PNG" width="450" height="800">
 </p>
 
-The script introduced above, [/PeaktoGeneLink_Analysis/EEC_Cohort/EECCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/EEC_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
+The script introduced above, [/PeaktoGeneLink_Analysis/EEC_Cohort/EEC_Cohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/EEC_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
 
 
 ## Figure 3 plotting 
