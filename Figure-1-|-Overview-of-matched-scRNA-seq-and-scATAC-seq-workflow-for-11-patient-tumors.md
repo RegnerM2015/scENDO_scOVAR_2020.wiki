@@ -1,6 +1,6 @@
 ## scRNA-seq processing workflow
 
-For each patient tumor sample, we run the essentially same script that performs the following tasks:
+For each patient tumor sample, we run essentially the same script that performs the following tasks:
 
 #### /Individual_Samples/*Patient[1-9]_scRNA-seq.R*
 1. Preprocessing & QC
