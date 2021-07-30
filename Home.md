@@ -6,7 +6,7 @@ Each page on the right outlines the code and necessary scripts to generate each 
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Table_Metadata.PNG" width="1000" height="333">
 
-The last two columns reflect the number of cells obtained post QC and in parentheses the total number of cells estimated by Cell Ranger. Asterisks in the Tumor site column denote a metastatic event. Race column abbreviations: African American (AA), Caucasian (CAU), Asian (AS).
+**Table legend:** The last two columns reflect the number of cells obtained post QC and in parentheses the total number of cells estimated by Cell Ranger. Asterisks in the Tumor site column denote a metastatic event. Race column abbreviations: African American (AA), Caucasian (CAU), Asian (AS).
 
 
 
