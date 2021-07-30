@@ -1,1 +1,2 @@
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Table_Metadata.PNG" width="900" height="300">
+
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="300" height="775">
