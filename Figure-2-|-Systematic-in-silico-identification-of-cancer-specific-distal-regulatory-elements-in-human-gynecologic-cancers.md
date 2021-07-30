@@ -23,21 +23,18 @@ The starting input for this workflow is the multi-sample ArchR Project (includin
 
 
 
-## Part II: Peak-to-gene correlation analysis with empirical false discovery rate (eFDR)
+## Part II: Screening for cancer-specifc peak-to-gene links
 
-The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-gene links were enriched in the cancer cell populations. To determine which of the cancer-enriched distal peak-to-gene links are "cancer-specific," we carried an elaborate genomic coordinate overlap analysis against a series of normal reference epigenomic profiles. H3K27ac (putative enhancer mark) peaks were downloaded from 
-
+The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-gene links were enriched in the cancer cell populations. To determine which of the cancer-enriched distal peak-to-gene links are "cancer-specific," we carried an elaborate genomic coordinate overlap analysis against a series of normal reference epigenomic profiles. H3K27ac (putative enhancer mark) peaks measured from the normal ovarian surface epithelium and fallopian tube secretory epithelium were downloaded from GSE68104. We also overlapped the cancer-enriched peaks against all ENCODE regulatory elements (cCREs) which includes elements active in normal epithelial tissue. Cancer-enriched peaks that did not overlap with any of these profiles were deemed "cancer-specific" and their corresponding gene(s) established a set of putative cancer-specific regulatory relationships. 
 
 <p align="center">
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/eFDR_permute.PNG" width="450" height="800">
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Overlap.PNG" width="450" height="800">
 </p>
 
+We used the following code to generate this set of reference epigenome profiles from the ovarian surface epithelium and Fallopian tube secretory epithelium:
 
-The starting input for this workflow is the multi-sample ArchR Project (including cells from all 11 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/Full_Cohort/Patients1-11_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/Full_Cohort) presented on the Figure 1 page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with heatmaps showing that distal peak accessibility is tightly linked to inferred gene expression. 
 
-#### [/PeaktoGeneLink_Analysis/Full_Cohort/FullCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/Full_Cohort)
-1. Run peak-to-gene correlation analysis under the permuted null condition 100 times record how many associations have a p-value <= alpha threshold
-1. Run peak-to-gene correlation analysis with the observed data and record how many associations have a p-value <= alpha threshold
 
+The script introduced above, [/PeaktoGeneLink_Analysis/Full_Cohort/FullCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/Full_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
 
 
