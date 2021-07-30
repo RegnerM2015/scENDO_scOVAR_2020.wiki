@@ -21,4 +21,4 @@ After processing each patient tumor sample, we run the following script that com
 
 #### Helpful graphic of scRNA-seq processing workflow:
 
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="400" height="875">
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="400" height="900">
