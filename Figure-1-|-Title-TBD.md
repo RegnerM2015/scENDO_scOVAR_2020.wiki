@@ -51,3 +51,4 @@ The starting inputs for this script are 1) the multi-sample (full cohort) Seurat
 1. Plot scRNA-seq/scATAC-seq UMAP plots colored by cell type
 1. Plot proportion bar charts for scRNA-seq and scATAC-seq showing the contribution of each patient to each cell type subcluster
 
+Interested in more exciting research in cancer genomics? Visit https://www.thefrancolab.org/ to learn more!
