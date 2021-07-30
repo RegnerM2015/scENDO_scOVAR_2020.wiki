@@ -71,7 +71,7 @@ The starting inputs for this script are 1) the multi-sample (HGSOC cohort) Seura
 
 ## Transcription factor motif analysis at distal-regulatory elements
 
-We next wanted to predict TF occupancy at these putative regulatory elements for the gene of interest. To account for single-nucleotide variants in our motif analysis, we first created separate bam files for the maligant fractions of Patient 8 and 9:
+We next wanted to predict TF occupancy at these putative regulatory elements for the gene of interest. To account for single-nucleotide variants in our motif analysis, we first created separate bam files for the maligant fractions of Patient 8 and 9. In other words, we wanted to only investigate the ATAC reads that came from cells in the predicted malignant clusters. We performed this operation using `bamslice` from cellranger-dna:
 
 ```
 #!/bin/bash
