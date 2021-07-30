@@ -3,7 +3,7 @@ The analyses performed for Figure 3, showcasing the Endometrioid Endometrial Can
 
 ## scRNA-seq processing workflow
 
-After processing each patient tumor sample, we run the following script that combines the Seurat objects for Patients 1-5 into one multi-sample Seurat object representing the EEC cohort of 5 patient samples. The starting input(s) for this script are the individual patient Seurat objects. The output is a fully processed multi-sample (EEC cohort) Seurat object. The following tasks are performed on this multi-sample Seurat object: 
+After processing each patient tumor sample, we run the following script that combines the Seurat objects for Patients 1-5 into one multi-sample Seurat object representing the EEC cohort of Patients 1-5. The starting input(s) for this script are the individual patient Seurat objects. The output is a fully processed multi-sample (EEC cohort) Seurat object. The following tasks are performed on this multi-sample Seurat object: 
 
 #### [/scRNA-seq Processing Scripts/EEC_Cohort/Patients1-5_scRNA-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scRNA-seq%20Processing%20Scripts/EEC_Cohort)
 1. Re-normalize and re-scale
