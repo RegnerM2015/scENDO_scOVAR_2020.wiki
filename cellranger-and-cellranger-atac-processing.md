@@ -1,7 +1,27 @@
 # CellRanger (version 3.1.0)
 
 ### /Example_Patients1-2_scRNA-seq_mkfastq.sh
-Demultiplex Illumina base calls into FASTQ files with CellRanger mkfastq
+Demultiplex Illumina base calls into FASTQ files with CellRanger mkfastq:
+```
+#!/usr/bin/env bash
+
+#SBATCH --job-name HMGVCBGX9
+#SBATCH -c 16
+#SBATCH --mem 80g
+#SBATCH --partition allnodes
+#SBATCH --output HMGVCBGX9_demultiplex.job.out
+#SBATCH --error HMGVCBGX9_demultiplex.job.err
+
+DATA=/datastore/nextgenout5/share/labs/bioinformatics/seqware/francolab_10x_copy
+OUT=/datastore/nextgenout5/share/labs/francolab/scRNA-seq_Endometrial.05.15.2019
+
+cellranger mkfastq --id=HMGVCBGX9 \
+                   --run=${DATA}/190514_NS500270_0297_AHMGVCBGX9 \
+                   --csv=${OUT}/Samplesheet.csv \
+                   --qc \
+                   --localcores=16
+```
+
 ### /Example_Patient1_scRNA-seq_CellRanger-count.sh
 Run CellRanger count pipeline for Patient 1 with refdata-cellranger-GRCh38-3.0.0
 ### /Example_Patient2_scRNA-seq_CellRanger-count.sh
