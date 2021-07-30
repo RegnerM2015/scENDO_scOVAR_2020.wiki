@@ -1,1 +1,1 @@
-test
+The analyses performed for Figure 3 showcasing the Endometrioid Endometrial Cancer (EEC) patients closely follow the workflows presented in the previous wiki pages for Figure 1 and Figure 2. 
