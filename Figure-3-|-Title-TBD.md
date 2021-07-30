@@ -33,7 +33,7 @@ Note that the last five steps are performed later on.
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Pipeline_Updated.PNG" width="800" height="1000">
 
-## Peak-to-gene correlation analysis with empirically-derived false discovery rate (eFDR) in EEC cohort
+## Peak-to-gene correlation analysis with empirically-derived false discovery rate (eFDR) in the EEC cohort
 
 The starting input for this workflow is the multi-sample ArchR Project (including cells from all 5 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/EEC_Cohort/Patients1-5_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/EEC_Cohort) presented earlier in this wiki page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with a heatmap showing that distal peak accessibility is tightly linked to inferred gene expression. We also write out a peak-to-gene metadata table that lists the peak coordinates, peak type (distal, promoter, intronic,exonic), gene name, correlation value, p-value, variance measures, etc. 
 
