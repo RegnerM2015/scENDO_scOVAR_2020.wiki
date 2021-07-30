@@ -29,7 +29,7 @@ After processing each patient tumor sample, we run the following script that com
 
 # scATAC-seq processing workflow
 
-#### /Full_Cohort/Patients1-11_scATAC-seq.R
+#### [/Full_Cohort/Patients1-11_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/Full_Cohort)
 1. Preprocessing & QC
 1. Feature selection, dimension reduction and label transferring using scRNA-seq cell type subcluster labels
 1. Peak calling within each inferred cell type subcluster
