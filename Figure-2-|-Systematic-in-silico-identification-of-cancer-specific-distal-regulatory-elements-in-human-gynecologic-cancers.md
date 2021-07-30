@@ -81,8 +81,8 @@ The starting inputs for this script are 1) the multi-sample (full cohort) Seurat
 
 ### [/Figure_2/Figure_2.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/Figure_2)
 
-1. Plot scRNA-seq/scATAC-seq UMAP plots colored by sample
-1. Plot scRNA-seq/scATAC-seq UMAP plots colored by cell type
-1. Plot proportion bar charts for scRNA-seq and scATAC-seq showing the contribution of each patient to each cell type subcluster
-
+1. Plot histograms of correlation values and p-values for both observed and null condition
+2. Plot bar charts for peaks per gene and genes per peak information
+3. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in violin plot
+4. Plot box plot for gene of interest and for pathway expression signature calculated by Seurat's *AddModuleScore()*
 
