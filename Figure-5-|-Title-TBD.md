@@ -1,1 +1,1 @@
-test
+The analyses presented in Figure 5 (HGSOC cohort) are essentially a recap of [Figure 4].
