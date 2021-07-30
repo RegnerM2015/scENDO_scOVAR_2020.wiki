@@ -86,3 +86,4 @@ The starting inputs for this script are 1) the multi-sample (full cohort) Seurat
 3. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in box plot
 4. Plot box plot for pathway expression signature calculated by Seurat's *AddModuleScore()*
 
+Interested in more exciting research in cancer genomics? Visit https://www.thefrancolab.org/ to learn more!
