@@ -7,7 +7,7 @@ Adapted from Figure 2A
 </p>
 
 <p align="center">
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Histograms_P2G.PNG" width="450" height="600">
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/eFDR_permute.PNG" width="450" height="800">
 </p>
 
 
@@ -27,12 +27,9 @@ The starting input for this workflow is the multi-sample ArchR Project (includin
 
 The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-gene links were enriched in the cancer cell populations. To determine which of the cancer-enriched distal peak-to-gene links are "cancer-specific," we carried an elaborate genomic coordinate overlap analysis against a series of normal reference epigenomic profiles. H3K27ac (putative enhancer mark) peaks were downloaded from 
 
-<p align="center">
-Adapted from Figure 2A
-</p>
 
 <p align="center">
-We insert peak-to-gene cartoon and histograms after publication
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/eFDR_permute.PNG" width="450" height="800">
 </p>
 
 
