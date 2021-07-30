@@ -94,7 +94,7 @@ cellranger-dna bamslice --id=BAMs_3BAE2L \
                        --csv=3BAE2L_config.csv \
                        --bam=/home/regnerm/ENDO_OVAR_PROJ/ovar_3BAE2L_ATAC/possorted_bam.bam
 ```
-We used the malignant-specific bam file for Patient 9 (aka Patient ID 3E5CFL) as input to into variant calling followed by FIMO motif scanning:
+We used the malignant-specific bam file for Patient 9 (aka Patient ID 3E5CFL) as input to into variant calling followed by FIMO motif scanning in the genomic regions of interest:
 
 ```
 #!/bin/bash
@@ -142,7 +142,7 @@ fimo --bgfile motif-file --oc promoter_fimo ${dir}/JASPAR2020_CORE_vertebrates_n
 ```
 
 
-Finally, we read in the FIMO motif scanning results and screen for TF matches with a q-value < 0.10. To further rank these TF motif predictions, we rank them by descending order in normalized pseudo-bulk TF gene expression within the malignant fraction of Patient 9 and plot their corresponding expression patterns in box plots. Note that "0-Epithelial cell","7-Epithelial cell","11-Epithelial cell","16-Epithelial cell" represent the malignant fraction of Patient 9. 
+Finally, we read the FIMO motif scanning results into R and screen for TF matches with a q-value < 0.10. To further rank these TF motif predictions, we rank them by descending order in normalized pseudo-bulk TF gene expression within the malignant fraction of Patient 9 and plot their corresponding expression patterns in box plots. Note that "0-Epithelial cell","7-Epithelial cell","11-Epithelial cell","16-Epithelial cell" represent the malignant fraction of Patient 9. 
 
 ```
 library(Seurat)
