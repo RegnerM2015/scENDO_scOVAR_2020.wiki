@@ -229,6 +229,4 @@ ggplot(tfs,aes(x=fct_rev(TF),y=Data))+
 
 
 writeLines(capture.output(sessionInfo()), "sessionInfo.txt")
-
-
 ```
