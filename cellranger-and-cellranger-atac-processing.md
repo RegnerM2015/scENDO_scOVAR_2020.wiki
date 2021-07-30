@@ -113,6 +113,24 @@ cellranger-atac count --id=3533EL-ATAC_A3_Update \
                       --localcores=16
 ```
 ### /Example_Patient2_scATAC-seq_CellRanger-count.sh
-Run CellRanger-atac count pipeline for Patient 2 with refdata-cellranger-atac-GRCh38-1.2.0
+Run CellRanger-atac count pipeline for Patient 2 with refdata-cellranger-atac-GRCh38-1.2.0:
+```
+#!/usr/bin/env bash
+
+#SBATCH --job-name 3571DL-ATAC_A4
+#SBATCH -c 16
+#SBATCH --mem 80g
+#SBATCH --partition allnodes
+#SBATCH --output 3571DL-ATAC_A4.cellranger-count.job.update.out 
+#SBATCH --error 3571DL-ATAC_A4.cellranger-count.job.update.err 
+
+DATA=/datastore/nextgenout5/share/labs/francolab/Data
+
+cellranger-atac count --id=3571DL-ATAC_A4_Update \
+                      --fastqs=./fastq_path2/H333JBGXB/3571DL-ATAC_A4 \
+                      --reference=${DATA}/refdata-cellranger-atac-GRCh38-1.2.0 \
+                      --sample=3571DL-ATAC_A4 \
+                      --localcores=16
+```
 
 ### Visit https://support.10xgenomics.com/single-cell-atac/software/overview/welcome for more details on the CellRanger ATAC workflow
