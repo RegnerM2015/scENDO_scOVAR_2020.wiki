@@ -32,7 +32,7 @@ After processing each patient tumor sample, we run the following script that com
 
 
 
-## Helpful graphic of scRNA-seq processing workflow:
+## Helpful graphic of scRNA-seq/scATAC-seq processing workflow:
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Pipeline_Updated.PNG" width="800" height="1000">
 
