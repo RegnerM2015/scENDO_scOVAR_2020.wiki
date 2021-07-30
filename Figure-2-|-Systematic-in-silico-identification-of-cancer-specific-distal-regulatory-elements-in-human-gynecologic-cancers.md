@@ -76,4 +76,4 @@ saveRDS(results,"Fallopian_Tube_Cell_line_Peaks.rds")
 
 The script introduced above, [/PeaktoGeneLink_Analysis/Full_Cohort/FullCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/Full_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
 
-
+## Figure 2 plotting
