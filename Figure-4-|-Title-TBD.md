@@ -69,3 +69,5 @@ The starting inputs for this script are 1) the multi-sample (HGSOC cohort) Seura
 1. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in box plot
 
 
+## Transcription factor motif analysis at distal-regulatory elements
+
