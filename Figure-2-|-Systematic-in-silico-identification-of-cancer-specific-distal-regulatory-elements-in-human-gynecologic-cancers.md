@@ -12,7 +12,7 @@ Adapted from Figure 2A
 
 
 
-The starting input for this workflow is the multi-sample ArchR Project (including cells from all 11 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/Full_Cohort/Patients1-11_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/Full_Cohort) presented on the Figure 1 page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with a heatmap showing that distal peak accessibility is tightly linked to inferred gene expression. 
+The starting input for this workflow is the multi-sample ArchR Project (including cells from all 11 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/Full_Cohort/Patients1-11_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/Full_Cohort) presented on the Figure 1 page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with a heatmap showing that distal peak accessibility is tightly linked to inferred gene expression. We also write out a peak-to-gene metadata table that lists the peak coordinates, peak type (distal, promoter, intronic,exonic), gene name, correlation value, p-value, variance measures, etc. 
 
 #### [/PeaktoGeneLink_Analysis/Full_Cohort/FullCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/Full_Cohort)
 1. Run peak-to-gene correlation analysis under the permuted null condition 100 times record how many associations have a p-value <= alpha threshold
@@ -77,12 +77,12 @@ saveRDS(results,"Fallopian_Tube_Cell_line_Peaks.rds")
 The script introduced above, [/PeaktoGeneLink_Analysis/Full_Cohort/FullCohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/Full_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
 
 ## Figure 2 plotting
-The starting inputs for this script are 1) the multi-sample (full cohort) Seurat object and 2) the multi-Sample ArchR project. The outputs are the UMAP plots and proportion bar charts presented in Figure 1. 
+The starting inputs for this script are 1) the multi-sample (full cohort) Seurat object and 2) the multi-Sample ArchR project with all peak-to-gene associations, and 3) the peak-to-gene link metadata table generated in the previous script. The outputs are the ATAC browser track per cluster for the gene locus of interest, the expression boxplot per cluster, the gene signature boxplot per cluster, the histograms showing the distributions of correlation and p-values, and the histograms showing the distribution of genes per peak and vice versa. 
 
 ### [/Figure_2/Figure_2.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/Figure_2)
 
 1. Plot histograms of correlation values and p-values for both observed and null condition
 2. Plot bar charts for peaks per gene and genes per peak information
-3. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in violin plot
+3. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in box plot
 4. Plot box plot for gene of interest and for pathway expression signature calculated by Seurat's *AddModuleScore()*
 
