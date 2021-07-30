@@ -66,5 +66,6 @@ The starting inputs for this script are 1) the multi-sample (full cohort) Seurat
 1. Plot scRNA-seq/scATAC-seq UMAP plots colored by sample
 1. Plot scRNA-seq/scATAC-seq UMAP plots colored by cell type
 1. Plot proportion bar charts for scRNA-seq and scATAC-seq showing the contribution of each patient to each cell type subcluster
-1. Plot browser track 
+1. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in box plot
+
 
