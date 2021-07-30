@@ -2,7 +2,7 @@
 
 For each patient tumor sample, we run essentially the same script that performs the following tasks:
 
-#### [/Individual_Samples/*Patient[1-9]_scRNA-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scRNA-seq%20Processing%20Scripts/Individual_Samples)
+#### [/Individual_Samples/Patient*[1-9]_scRNA-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scRNA-seq%20Processing%20Scripts/Individual_Samples)
 1. Preprocessing & QC
 1. Feature selection, dimension reduction and clustering 
 1. inferCNV
