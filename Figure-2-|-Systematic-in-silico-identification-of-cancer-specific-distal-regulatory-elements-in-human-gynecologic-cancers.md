@@ -7,7 +7,7 @@ Adapted from Figure 2A
 </p>
 
 <p align="center">
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Pipeline_Updated.PNG" width="800" height="1000">
+<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Histograms_P2G.PNG" width="450" height="600">
 </p>
 
 
