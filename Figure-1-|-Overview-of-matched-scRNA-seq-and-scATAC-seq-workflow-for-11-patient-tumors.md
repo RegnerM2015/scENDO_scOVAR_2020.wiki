@@ -23,3 +23,13 @@ After processing each patient tumor sample, we run the following script that com
 #### Helpful graphic of scRNA-seq processing workflow:
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/RNA_pipeline.PNG" width="400" height="1000">
+
+
+
+
+# scATAC-seq processing workflow
+
+#### /Full_Cohort/Patients1-11_scATAC-seq.R
+1. Preprocessing & QC
+1. Feature selection, dimension reduction and label transferring using scRNA-seq cell type subcluster labels
+1. Peak calling within each inferred cell type subcluster
