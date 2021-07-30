@@ -1,4 +1,4 @@
-The analyses performed for Figure 3 showcasing the Endometrioid Endometrial Cancer (EEC) patients closely follow the workflows presented in the previous wiki pages for [Figure 1](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-1-%7C-Overview-of-matched-scRNA-seq-and-scATAC-seq-workflow-for-11-patient-tumors) and [Figure 2](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-2-%7C-Systematic-in-silico-identification-of-cancer-specific-distal-regulatory-elements-in-human-gynecologic-cancers). 
+The analyses performed for Figure 3, showcasing the Endometrioid Endometrial Cancer (EEC) cohort of patients, closely follow the workflows presented in the previous wiki pages for [Figure 1](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-1-%7C-Overview-of-matched-scRNA-seq-and-scATAC-seq-workflow-for-11-patient-tumors) and [Figure 2](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-2-%7C-Systematic-in-silico-identification-of-cancer-specific-distal-regulatory-elements-in-human-gynecologic-cancers). 
 
 
 ## scRNA-seq processing workflow
