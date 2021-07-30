@@ -84,5 +84,5 @@ The starting inputs for this script are 1) the multi-sample (full cohort) Seurat
 1. Plot histograms of correlation values and p-values for both observed and null condition
 2. Plot bar charts for peaks per gene and genes per peak information
 3. Plot scATAC-seq browser track for gene of interest and corresponding scRNA-seq expression in box plot
-4. Plot box plot for gene of interest and for pathway expression signature calculated by Seurat's *AddModuleScore()*
+4. Plot box plot for pathway expression signature calculated by Seurat's *AddModuleScore()*
 
