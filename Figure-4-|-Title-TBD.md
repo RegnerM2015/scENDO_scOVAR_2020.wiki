@@ -33,7 +33,7 @@ Note that the last five steps are performed later on.
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Pipeline_Updated.PNG" width="800" height="1000">
 
-## Peak-to-gene correlation analysis with empirically-derived false discovery rate (eFDR)
+## Peak-to-gene correlation analysis with empirically-derived false discovery rate (eFDR) in HGSOC cohort
 
 The starting input for this workflow is the multi-sample ArchR Project (including cells from all 5 patients) saved as an rds object that contains 1) a 500 bp genomic tile matrix, 2) an estimated gene activity matrix, 3) an inferred gene expression matrix, and 4) a peak matrix. We generated this multi-sample ArchR Project using [/scATAC-seq Processing Scripts/HGSOC_Cohort/Patients8-9_scATAC-seq.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/scATAC-seq%20Processing%20Scripts/HGSOC_Cohort) presented earlier in this wiki page. The output of this script is a new ArchR project that contains **all** peak-to-gene associations including those that may be statistically insignificant along with a heatmap showing that distal peak accessibility is tightly linked to inferred gene expression. We also write out a peak-to-gene metadata table that lists the peak coordinates, peak type (distal, promoter, intronic,exonic), gene name, correlation value, p-value, variance measures, etc. 
 
@@ -46,7 +46,7 @@ The starting input for this workflow is the multi-sample ArchR Project (includin
 
 
 
-## Part II: Screening for cancer-specifc peak-to-gene links
+## Screening for cancer-specifc peak-to-gene links in the HGSOC cohort
 
 The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-gene links were enriched in the cancer cell populations. To determine which of the cancer-enriched distal peak-to-gene links are "cancer-specific," we carried an elaborate genomic coordinate overlap analysis against a series of normal reference epigenomic profiles. H3K27ac (putative enhancer mark) peaks measured from the normal ovarian surface epithelium and fallopian tube secretory epithelium were downloaded from GSE68104. We also overlapped the cancer-enriched peaks against all ENCODE regulatory elements (cCREs) which includes elements active in normal epithelial tissue. Cancer-enriched peaks that did not overlap with any of these profiles were deemed "cancer-specific" and their corresponding gene(s) established a set of putative cancer-specific regulatory relationships. 
 
