@@ -29,7 +29,7 @@ The R package [ArchR](https://www.archrproject.com/) was used extensively for th
 
 ## Helpful graphic of scRNA-seq/scATAC-seq processing workflow:
 
-Note that the last five steps are performed later on. 
+Note that the last five steps were not performed in the EEC cohort analysis. 
 
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Pipeline_Updated.PNG" width="800" height="1000">
 
