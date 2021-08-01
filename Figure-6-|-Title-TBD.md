@@ -1,5 +1,7 @@
 We adapted our method called Total Functional Score of Enhancer Elements (TFSEE) to predict which TFs are enriched at active enhancer-like elements within malignant cell types (Franco et al., 2018; Malladi et al., 2020). To do this, we leveraged our matched scRNA-seq and scATAC-seq data to infer 1) TF expression, 2) enhancer-like element activity and 3) TF motif prediction within enhancer-like elements for each malignant population of interest.  TFSEE allows for the simultaneous assessment of enhancer activity and TF gene expression, and identification of TFs that drive gene expression programs in malignant cell states. Referring back to the entire patient cohort, 11 malignant cell type subclusters were chosen for TFSEE analysis based on patient specificity, inferred CNV events and/or cancer biomarker expression patterns.
-
+<p align="center">
+Adapted from Figure 6A
+</p>
 <p align="center">
 <img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/TFSEE_cartoon-update.PNG" width=775" height="300">
 </p>
