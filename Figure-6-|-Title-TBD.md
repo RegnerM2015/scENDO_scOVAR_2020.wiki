@@ -372,7 +372,7 @@ motif_enhancers_scaled.to_csv("motif_enhancers_scaled.txt",sep = "\t")
 
 ## Part III: Assemble inputs and run TFSEE:
 
-Finally, we assemble the TF motif prediction matrix, the TF expression matrix, and the enhancer matrix. For each matrix, we transform them via the regularized logarithm transformation from DESeq2 and scale from 0-1. The scaled enhancer activity matrix was multiplied with the scaled TF motif prediction matrix to form an intermediate matrix product. This matrix product was element-wise multiplied with the scaled TF expression matrix to form the final TFSEE matrix used in downstream analysis. These operations were performed in the following script which is also listed below: https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Figure_6/TFSEE_Step4_Matrix_Calculations.R
+Finally, we assemble the TF motif prediction matrix, the TF expression matrix, and the enhancer matrix. To normalize the pseudo-bulk TF expression matrix and the pseudo-bulk peak/enhancer matrix, we apply the regularized logarithm transformation from DESeq2. Then we subset each matrix (so that they all have shared features) and scale from 0-1. The scaled enhancer activity matrix was multiplied with the scaled TF motif prediction matrix to form an intermediate matrix product. This matrix product was element-wise multiplied with the scaled TF expression matrix to form the final TFSEE matrix used in downstream analysis. These operations were performed in the following script which is also listed below: https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Figure_6/TFSEE_Step4_Matrix_Calculations.R
 
 
 ```
@@ -1016,6 +1016,6 @@ writeLines(capture.output(sessionInfo()), "sessionInfo_TFSEE_Plotting.txt")
 ```
 
 
-
+Interested in more exciting research in cancer genomics? Visit https://www.thefrancolab.org/ to learn more!
 
 
