@@ -198,7 +198,7 @@ for ( i in 1:length(labels)){
 writeLines(capture.output(sessionInfo()), "sessionInfo_TFSEE_Step1_NonZero_Enhancers.txt")
 ```
 
-Using the bed files recording genomic coordinates of the distal regulatory elements enriched in each malignant cell type cluster, we conduct MEME motif discovery followed by TOMTOM motif matching. This step results in the TF motif prediction matrix required for the TFSEE computation. The following script performs these operations and is also listed below: https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Figure_6/TFSEE_Step2_Motif_Enrich.sh
+Using the bed files recording genomic coordinates of the distal regulatory elements enriched in each malignant cell type cluster, we conduct MEME motif discovery followed by TOMTOM motif matching. This step will eventually result in the TF motif prediction matrix required for the TFSEE computation. The following script performs these operations and is also listed below: https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Figure_6/TFSEE_Step2_Motif_Enrich.sh
 
 ```
 #!/bin/bash
