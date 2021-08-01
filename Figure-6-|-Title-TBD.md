@@ -88,3 +88,8 @@ write.table(bed,"Marker_Enhancers_ArchR-nodups.bed",row.names = F,col.names = F,
 
 writeLines(capture.output(sessionInfo()), "sessionInfo_Intersect_DiffPeaks_P2Gs.txt")
 ```
+
+## Part II: Generating the input matrices for the TFSEE computation
+
+
+
