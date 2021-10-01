@@ -1,4 +1,4 @@
-The analyses performed for Figure 4, showcasing the High-Grade Serous Ovarian Cancer (HGSOC) cohort of patients, closely follow the workflows presented in the previous wiki pages for [Figure 1](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-1-%7C-Title-TBD) and [Figure 2](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-2-%7C-Title-TBD). 
+The analyses performed for Figure 4, showcasing the High-Grade Serous Ovarian Cancer (HGSOC) cohort of patients, closely follow the workflows presented in the previous wiki pages for [Figure 1](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-1) and [Figure 2](https://github.com/RegnerM2015/scENDO_scOVAR_2020/wiki/Figure-2). 
 
 
 ## scRNA-seq processing workflow
