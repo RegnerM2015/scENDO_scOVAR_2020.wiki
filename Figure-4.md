@@ -50,10 +50,6 @@ The starting input for this workflow is the multi-sample ArchR Project (includin
 
 The heatmap of distal peak-to-gene links allowed us to visualize which peak-to-gene links were enriched in the cancer cell populations. To determine which of the cancer-enriched distal peak-to-gene links are "cancer-specific," we carried an elaborate genomic coordinate overlap analysis against a series of normal reference epigenomic profiles. H3K27ac (putative enhancer mark) peaks measured from the normal ovarian surface epithelium and fallopian tube secretory epithelium were downloaded from GSE68104. We also overlapped the cancer-enriched peaks against all ENCODE regulatory elements (cCREs) which includes elements active in normal epithelial tissue. Cancer-enriched peaks that did not overlap with any of these profiles were deemed "cancer-specific" and their corresponding gene(s) established a set of putative cancer-specific regulatory relationships. 
 
-<p align="center">
-<img src="https://github.com/RegnerM2015/scENDO_scOVAR_2020/blob/main/Overlap.PNG" width="450" height="800">
-</p>
-
 The script introduced above, [/PeaktoGeneLink_Analysis/HGSOC_Cohort/HGSOC_Cohort_P2G.R](https://github.com/RegnerM2015/scENDO_scOVAR_2020/tree/main/PeaktoGeneLink_Analysis/HGSOC_Cohort), also performs this overlap analysis after computing the peak-to-gene correlations. 
 
 
